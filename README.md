@@ -1,37 +1,52 @@
 # Bereket Aschalew
 
-Software Engineer focused on backend development and building reliable systems with Go.
+Backend Software Engineer focused on building reliable, high-throughput systems with **Go**, **PostgreSQL**, and **Redis**, plus cross-platform mobile development with **Flutter**.
 
-I work on backend architecture, API design, database systems, and asynchronous processing. I also develop cross-platform applications with Flutter.
+Trained at [A2SV](https://a2sv.org/) (Google-backed), **Codeforces Expert**, and active open-source Go contributor.
 
-I trained at [A2SV](https://a2sv.org/), a Google-backed competitive programming program, where I received **Top Problem Solver** and **Top Contest Performer** awards.
+---
 
-## Technical Skills
+## Open Source Contributions
 
-**Languages:** Go · Python · Dart · JavaScript · TypeScript
+- **[Prometheus](https://github.com/prometheus/client_golang/pull/2222)** *(Go, Monitoring)* — Merged production Go contribution to the CNCF monitoring system.
+- **[OneBusAway (Watchdog & Maglev)](https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+state%3Aclosed+author%3ABereke1t2)** *(Go, PostgreSQL)* — **12+ merged PRs**: built persistent vehicle anomaly history auditing and resolved concurrency, stale-feed, and PostgreSQL unique-index consistency bugs.
 
-**Backend:** Gin · Echo · Django · Express · REST APIs
+---
 
-**Mobile & Frontend:** Flutter · React · Bloc · Riverpod
+## Experience Highlights
 
-**Databases & Infrastructure:** PostgreSQL · Redis · MongoDB · Supabase · Docker
+- **Simba Tech** *(Remote, Go & PostgreSQL)* — Built real-time messaging backend integrated with a Flutter mobile client.
+- **Eskalate** *(Flutter & Mobile)* — Built forms, state management, and offline sync validation for ShopAlly, cutting sync failures by 25% (**1st Place**, A2SV Internship Project Competition 2026).
 
-**Other:** Distributed Systems · Clean Architecture · AST · pgvector · RAG
+---
 
 ## Selected Projects
 
-- **[Athena](https://github.com/Bereke1t2/Athena)** — Academic research discovery platform with hybrid vector retrieval and grounded AI assistance.
-- **[Memere](https://github.com/Bereke1t2/Memere)** — Full-stack educational platform featuring adaptive streaming, online examinations, and integrated payments.
-- **[GezeLang](https://github.com/Bereke1t2/GezeLang)** — Source-to-source compiler supporting Amharic and other Ethiopian languages.
-- **[CPD-Hub](https://github.com/Bereke1t2/cpd-hub)** — Competitive programming community platform for progress tracking, contests, and engagement.
-- **[Kelal Studio](https://github.com/Bereke1t2/KELAL-STUDIO)** — AI-powered marketing and brand management platform for Ethiopian businesses.
+- **[Memere / Mirkuz](https://github.com/Bereke1t2/Memere)** *(Go, Redis, PostgreSQL)* — Real-time exam infrastructure for 1,000+ concurrent users: sub-10ms p99 Redis leaderboards, async Go HLS video workers, idempotent Telebirr/Chapa/Stripe webhooks, and 90% Postgres query latency reduction.
+- **[Athena](https://github.com/Bereke1t2/Athena)** *(Python, pgvector, Redis)* — Academic research & hybrid retrieval platform cutting p95 search latency by 86% (350ms → 50ms) with fault-tolerant async ingestion and citation-grounded streaming chat.
+- **[GezeLang](https://github.com/Bereke1t2/GezeLang)** *(Compiler / AST)* — Open-source Ethiopic-script transpiler parsing 1MB batch scripts in under 0.6s.
+- **[CPD-Hub](https://github.com/Bereke1t2/cpd-hub)** — Competitive programming community platform for contest and progress tracking.
+- **[Kelal Studio](https://github.com/Bereke1t2/KELAL-STUDIO)** — AI-powered marketing and brand management platform.
+
+---
+
+## Technical Skills
+
+**Languages:** Go · Python · Dart · TypeScript · JavaScript · C++  
+**Backend & Data:** Gin · Echo · Django · REST/gRPC · PostgreSQL · Redis · MongoDB · pgvector  
+**Mobile & Frontend:** Flutter (BLoC, Riverpod) · React  
+**Infrastructure & Engineering:** Docker · Linux · CI/CD · AWS S3 · Distributed Systems · Clean Architecture
+
+---
 
 ## Competitive Programming
 
-- **A2SV:** Top Problem Solver · Top Contest Performer
-- **[Codeforces](https://codeforces.com/profile/Bereket12)**
+- **Codeforces:** **Expert** ([Bereket12](https://codeforces.com/profile/Bereket12)) · 1,600+ problems solved across Codeforces & LeetCode
+- **A2SV:** Top Problem Solver · Top Contest Performer · 1st Place Project Competition (2026)
 - **[LeetCode](https://leetcode.com/u/Bereket_aschalew)**
+
+---
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew1212@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew112@gmail.com)
