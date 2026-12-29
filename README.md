@@ -22,7 +22,7 @@ Trained at [A2SV](https://a2sv.org/) (Google-backed), **Codeforces Expert**, and
 
 ## Selected Projects
 
-- **[Memere / Mirkuz](https://github.com/Bereke1t2/Memere)** *(Go, Redis, PostgreSQL)* — Real-time exam infrastructure for 1,000+ concurrent users: sub-10ms p99 Redis leaderboards, async Go HLS video workers, idempotent Telebirr/Chapa/Stripe webhooks, and 90% Postgres query latency reduction.
+- **[ Mirkuz]([https://github.com/Bereke1t2/Memer](https://www.mirkuz.app/))** *(Go, Redis, PostgreSQL)* — Real-time exam infrastructure for 1,000+ concurrent users: sub-10ms p99 Redis leaderboards, async Go HLS video workers, idempotent Telebirr/Chapa/Stripe webhooks, and 90% Postgres query latency reduction.
 - **[Athena](https://github.com/Bereke1t2/Athena)** *(Python, pgvector, Redis)* — Academic research & hybrid retrieval platform cutting p95 search latency by 86% (350ms → 50ms) with fault-tolerant async ingestion and citation-grounded streaming chat.
 - **[GezeLang](https://github.com/Bereke1t2/GezeLang)** *(Compiler / AST)* — Open-source Ethiopic-script transpiler parsing 1MB batch scripts in under 0.6s.
 - **[CPD-Hub](https://github.com/Bereke1t2/cpd-hub)** — Competitive programming community platform for contest and progress tracking.
