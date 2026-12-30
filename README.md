@@ -2,7 +2,7 @@
 
 Backend engineer working mostly with **Go** and **PostgreSQL**. I also build mobile apps with **Flutter**.
 
-[Portfolio](https://bereketaschalew.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew112@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew112@gmail.com)
 
 ## Open source
 
