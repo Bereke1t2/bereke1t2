@@ -1,52 +1,28 @@
 # Bereket Aschalew
 
-Backend Software Engineer focused on building reliable, high-throughput systems with **Go**, **PostgreSQL**, and **Redis**, plus cross-platform mobile development with **Flutter**.
+Backend engineer working mostly with **Go** and **PostgreSQL**. I also build mobile apps with **Flutter**.
 
-Trained at [A2SV](https://a2sv.org/) (Google-backed), **Codeforces Expert**, and active open-source Go contributor.
+[Portfolio](https://bereketaschalew.vercel.app) · [LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew112@gmail.com)
 
----
+## Open source
 
-## Open Source Contributions
+- **[Prometheus client_golang](https://github.com/prometheus/client_golang/pull/2222)**: better context and logging during remote write retries.
+- **[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+is%3Amerged+author%3ABereke1t2)**: 11 merged PRs, including [vehicle anomaly history](https://github.com/OneBusAway/watchdog/pull/447) and the API endpoints that read it.
+- **[OneBusAway Maglev](https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+is%3Amerged+author%3ABereke1t2)**: 3 merged PRs, including a fix for [vehicles running past midnight](https://github.com/OneBusAway/maglev/pull/2514).
 
-- **[Prometheus](https://github.com/prometheus/client_golang/pull/2222)** *(Go, Monitoring)* — Merged production Go contribution to the CNCF monitoring system.
-- **[OneBusAway (Watchdog & Maglev)](https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+state%3Aclosed+author%3ABereke1t2)** *(Go, PostgreSQL)* — **12+ merged PRs**: built persistent vehicle anomaly history auditing and resolved concurrency, stale-feed, and PostgreSQL unique-index consistency bugs.
+## Projects
 
----
+- **[Athena](https://github.com/Bereke1t2/Athena)** (Go, PostgreSQL, pgvector, Flutter): search research papers and ask questions with cited answers. Redis caching takes p95 search from 350ms to 50ms on repeat queries ([benchmark](https://github.com/Bereke1t2/Athena/blob/main/docs/benchmarks/search-golden.md)).
+- **[GezeLang](https://github.com/Bereke1t2/gezeLang)** (Python, C): write Python in Amharic and 14 other Ethiopian languages. [Try it in the browser](https://bereke1t2.github.io/gezeLang/playground.html).
+- **[Mirkuz](https://www.mirkuz.app)** (Go, PostgreSQL, Redis, Flutter): exam prep app for Grade 12 students in Ethiopia.
+- **[CPD Hub](https://github.com/Bereke1t2/cpd-hub)** (Flutter, Go): contest and progress tracking for a competitive programming club.
 
-## Experience Highlights
+## Experience
 
-- **Simba Tech** *(Remote, Go & PostgreSQL)* — Built real-time messaging backend integrated with a Flutter mobile client.
-- **Eskalate** *(Flutter & Mobile)* — Built forms, state management, and offline sync validation for ShopAlly, cutting sync failures by 25% (**1st Place**, A2SV Internship Project Competition 2026).
+- **Simba Tech** (remote): real-time messaging backend in Go and PostgreSQL.
+- **Eskalate**: forms, state management and offline sync for ShopAlly, a Flutter app. 1st place, A2SV Internship Project Competition 2026.
+- **[A2SV](https://a2sv.org/)**: software engineering and problem solving training.
 
----
+## Competitive programming
 
-## Selected Projects
-
-- **[ Mirkuz](https://www.mirkuz.app)** *(Go, Redis, PostgreSQL)* — Real-time exam infrastructure for 1,000+ concurrent users: sub-10ms p99 Redis leaderboards, async Go HLS video workers, idempotent Telebirr/Chapa/Stripe webhooks, and 90% Postgres query latency reduction.
-- **[Athena](https://github.com/Bereke1t2/Athena)** *(Python, pgvector, Redis)* — Academic research & hybrid retrieval platform cutting p95 search latency by 86% (350ms → 50ms) with fault-tolerant async ingestion and citation-grounded streaming chat.
-- **[GezeLang](https://github.com/Bereke1t2/GezeLang)** *(Compiler / AST)* — Open-source Ethiopic-script transpiler parsing 1MB batch scripts in under 0.6s.
-- **[CPD-Hub](https://github.com/Bereke1t2/cpd-hub)** — Competitive programming community platform for contest and progress tracking.
-- **[Kelal Studio](https://github.com/Bereke1t2/KELAL-STUDIO)** — AI-powered marketing and brand management platform.
-
----
-
-## Technical Skills
-
-**Languages:** Go · Python · Dart · TypeScript · JavaScript · C++  
-**Backend & Data:** Gin · Echo · Django · REST/gRPC · PostgreSQL · Redis · MongoDB · pgvector  
-**Mobile & Frontend:** Flutter (BLoC, Riverpod) · React  
-**Infrastructure & Engineering:** Docker · Linux · CI/CD · AWS S3 · Distributed Systems · Clean Architecture
-
----
-
-## Competitive Programming
-
-- **Codeforces:** **Expert** ([Bereket12](https://codeforces.com/profile/Bereket12)) · 1,600+ problems solved across Codeforces & LeetCode
-- **A2SV:** Top Problem Solver · Top Contest Performer · 1st Place Project Competition (2026)
-- **[LeetCode](https://leetcode.com/u/Bereket_aschalew)**
-
----
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/bereket-aschalew/) · [Email](mailto:bereketaschalew112@gmail.com)
+[Codeforces](https://codeforces.com/profile/Bereket12): peak Expert (1632) · [LeetCode](https://leetcode.com/u/Bereket_aschalew) · 1,600+ problems solved
