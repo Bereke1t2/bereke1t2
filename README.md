@@ -8,7 +8,7 @@ Backend engineer working mostly with **Go** and **PostgreSQL**. I also build mob
 
 - **[Prometheus client_golang](https://github.com/prometheus/client_golang/pull/2222)**: better context and logging during remote write retries.
 - **[OneBusAway Watchdog](https://github.com/OneBusAway/watchdog/pulls?q=is%3Apr+is%3Amerged+author%3ABereke1t2)**: 11 merged PRs, including [vehicle anomaly history](https://github.com/OneBusAway/watchdog/pull/447) and the API endpoints that read it.
-- **[OneBusAway Maglev](https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+is%3Amerged+author%3ABereke1t2)**: 3 merged PRs, including a fix for [vehicles running past midnight](https://github.com/OneBusAway/maglev/pull/2514).
+- **[OneBusAway Maglev](https://github.com/OneBusAway/maglev/pulls?q=is%3Apr+is%3Amerged+author%3ABereke1t2)**: 5 merged PRs, including a fix for [vehicles running past midnight](https://github.com/OneBusAway/maglev/pull/2514).
 
 ## Projects
 
